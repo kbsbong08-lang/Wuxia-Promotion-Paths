@@ -6,7 +6,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 31,
     "row": 1,
     "civilopediaText": [
       {
@@ -25,8 +25,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 30,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 나한권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -44,8 +44,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 30,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 나한권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -63,8 +63,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 30,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대력금강수 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -82,8 +82,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 30,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대력금강수 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -101,8 +101,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 30,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 백보신권 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -120,8 +120,8 @@
     "uniques": [
       "[+25]% Strength <vs cities>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 30,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 백보신권 대성: 도시 상대 전투력 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -139,8 +139,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 31,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -158,8 +158,8 @@
     "uniques": [
       "[+5]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 31,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 호신강기 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -177,8 +177,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 31,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 금강불괴신공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -196,8 +196,8 @@
     "uniques": [
       "[+8]% Strength <when defending>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 31,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 금강불괴신공 대성: 방어 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -215,8 +215,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 31,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 세수경 초성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -234,8 +234,8 @@
     "uniques": [
       "[+8] HP when healing"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 31,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 세수경 대성: 휴식 회복 +8. 앞선 승급과 효과가 누적됩니다."
@@ -253,7 +253,7 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 1,
+    "column": 32,
     "row": 2,
     "civilopediaText": [
       {
@@ -272,8 +272,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 32,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 금강부동신법 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -291,8 +291,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 32,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 일위도강 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -310,8 +310,8 @@
     "uniques": [
       "Eliminates combat penalty for attacking over a river"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 32,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 일위도강 대성: 강을 건너 공격할 때의 불이익 제거. 앞선 승급과 효과가 누적됩니다."
@@ -329,8 +329,8 @@
     "uniques": [
       "[+5]% Strength <vs [Mounted] units>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 32,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 사자후 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -348,8 +348,8 @@
     "uniques": [
       "[+35]% Strength <vs [Mounted] units>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 32,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 사자후 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
@@ -373,8 +373,8 @@
       "Only available <for units with [WH Shaolin I3T2]>",
       "Only available <for units with [WH Shaolin S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 31,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 역근경: 전투력 +40%, 휴식 회복 +10. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -388,7 +388,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 34,
     "row": 1,
     "civilopediaText": [
       {
@@ -407,8 +407,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 33,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 면장 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -426,8 +426,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 33,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 면장 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -445,8 +445,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 33,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 태극권 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -464,8 +464,8 @@
     "uniques": [
       "[+8]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 33,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 태극권 대성: 근접 방어 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -483,8 +483,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 33,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 태극검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -502,8 +502,8 @@
     "uniques": [
       "[+20]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 33,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 태극검법 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -521,8 +521,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 34,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 태극기공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -540,8 +540,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 34,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 태극기공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -559,8 +559,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 34,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 양의심법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -578,8 +578,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 34,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 양의심법 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -597,8 +597,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 34,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 순양무극공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -616,8 +616,8 @@
     "uniques": [
       "[+25]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 34,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 순양무극공 대성: 방어 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -635,7 +635,7 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 1,
+    "column": 35,
     "row": 2,
     "civilopediaText": [
       {
@@ -654,8 +654,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 35,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 구궁보 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -673,8 +673,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 35,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 제운종 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -692,8 +692,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 35,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 제운종 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -711,8 +711,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 35,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 진무칠절진 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -730,8 +730,8 @@
     "uniques": [
       "[+20]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 35,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 진무칠절진 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -756,8 +756,8 @@
       "Only available <for units with [WH Wudang I3T2]>",
       "Only available <for units with [WH Wudang S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 34,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 태극혜검: 방어 +50%, 공격 +20%, 공격 후 남은 이동력으로 이동 가능. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -771,7 +771,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 37,
     "row": 1,
     "civilopediaText": [
       {
@@ -790,8 +790,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 36,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 육합검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -809,8 +809,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 36,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 육합검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -828,8 +828,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 36,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 낙영검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -847,8 +847,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 36,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 낙영검법 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -866,8 +866,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 36,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 매화영롱검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -885,8 +885,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 36,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 매화영롱검 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -904,8 +904,8 @@
     "uniques": [
       "[+5]% XP gained from combat"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 37,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 육합공 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -923,8 +923,8 @@
     "uniques": [
       "[+10]% XP gained from combat"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 37,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 육합공 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -942,8 +942,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 37,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 매화기공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -961,8 +961,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 37,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 매화기공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -980,8 +980,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 37,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 자하신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -999,8 +999,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 37,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 자하신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -1018,7 +1018,7 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 1,
+    "column": 38,
     "row": 2,
     "civilopediaText": [
       {
@@ -1037,8 +1037,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 38,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 오행매화보 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -1056,8 +1056,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 38,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 암향표 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -1075,8 +1075,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 38,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 암향표 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -1094,8 +1094,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 38,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 태을미리보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1113,8 +1113,8 @@
     "uniques": [
       "[+20]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 38,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 태을미리보 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -1138,8 +1138,8 @@
       "Only available <for units with [WH Huashan I3T2]>",
       "Only available <for units with [WH Huashan S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 37,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 이십사수매화검법: 공격 +40%, 턴당 공격 기회 +1 (남은 이동력 필요). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 추가 공격은 +1회이며 공격마다 남은 이동력이 필요합니다."
@@ -1153,7 +1153,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 40,
     "row": 1,
     "civilopediaText": [
       {
@@ -1172,8 +1172,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 39,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 장괘장권구식 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1191,8 +1191,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 39,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 장괘장권구식 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1210,8 +1210,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 39,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 유운검법 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1229,8 +1229,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 39,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 유운검법 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1248,8 +1248,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 39,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 낙뢰구검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1267,8 +1267,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 39,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 낙뢰구검 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -1286,8 +1286,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 40,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 정심토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -1305,8 +1305,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 40,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 정심토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -1324,8 +1324,8 @@
     "uniques": [
       "[+5]% XP gained from combat"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 40,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현문축기 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1343,8 +1343,8 @@
     "uniques": [
       "[+10]% XP gained from combat"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 40,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현문축기 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -1362,8 +1362,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 40,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 은하천강신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1381,8 +1381,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 40,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 은하천강신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -1400,7 +1400,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 41,
     "row": 2,
     "civilopediaText": [
       {
@@ -1419,8 +1419,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 41,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 월녀보 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1438,8 +1438,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 41,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 유운비수 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1457,8 +1457,8 @@
     "uniques": [
       "[+8]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 41,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 유운비수 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -1476,8 +1476,8 @@
     "uniques": [
       "[+5]% Strength <vs [Mounted] units>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 41,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천둔장법 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1495,8 +1495,8 @@
     "uniques": [
       "[+35]% Strength <vs [Mounted] units>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 41,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천둔장법 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
@@ -1521,8 +1521,8 @@
       "Only available <for units with [WH Zhongnan I3T2]>",
       "Only available <for units with [WH Zhongnan S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 40,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 천하삼십육검법: 전투력 +30%, 방어 +20%, 기본 협공 보너스 +60% 강화 (고정 전투력이 아닌 협공 배율 보너스). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -1536,7 +1536,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 43,
     "row": 1,
     "civilopediaText": [
       {
@@ -1555,8 +1555,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 42,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복마검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1574,8 +1574,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 42,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복마검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1593,8 +1593,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 42,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복마대력수 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1612,8 +1612,8 @@
     "uniques": [
       "[+8]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 42,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복마대력수 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -1631,8 +1631,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 42,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 광성이십사단공 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1650,8 +1650,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 42,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 광성이십사단공 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -1669,8 +1669,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 43,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 양의축기 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -1688,8 +1688,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 43,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 양의축기 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -1707,8 +1707,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 43,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 복마신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1726,8 +1726,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 43,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 복마신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1745,8 +1745,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 43,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 칠상조화결 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1764,8 +1764,8 @@
     "uniques": [
       "[+20]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 43,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 칠상조화결 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -1783,7 +1783,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 44,
     "row": 2,
     "civilopediaText": [
       {
@@ -1802,8 +1802,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 44,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 복마보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -1821,8 +1821,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 44,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 관혼팔담진 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1840,8 +1840,8 @@
     "uniques": [
       "[+8]% Strength <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 44,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 관혼팔담진 대성: 방어 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -1859,8 +1859,8 @@
     "uniques": [
       "[+5]% Strength <vs cities>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 44,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 내경관통 초성: 도시 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1878,8 +1878,8 @@
     "uniques": [
       "[+35]% Strength <vs cities>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 44,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 내경관통 대성: 도시 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
@@ -1903,8 +1903,8 @@
       "Only available <for units with [WH Kongtong I3T2]>",
       "Only available <for units with [WH Kongtong S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 43,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 칠상권: 공격 +60%, 부상 적 부대 상대 전투력 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -1918,7 +1918,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 46,
     "row": 1,
     "civilopediaText": [
       {
@@ -1937,8 +1937,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 45,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 운학장 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -1956,8 +1956,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 45,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 운학장 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1975,8 +1975,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Rough terrain] tiles>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 45,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용호풍운조 초성: 험지 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -1994,8 +1994,8 @@
     "uniques": [
       "[+8]% Strength <when fighting in [Rough terrain] tiles>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 45,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용호풍운조 대성: 험지 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -2013,8 +2013,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 45,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용무선회각 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2032,8 +2032,8 @@
     "uniques": [
       "[+20]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 45,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용무선회각 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -2051,8 +2051,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 46,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 옥심귀일공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2070,8 +2070,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 46,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 옥심귀일공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -2089,8 +2089,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 46,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 상청무상신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2108,8 +2108,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 46,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 상청무상신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2127,8 +2127,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 46,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 운룡호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2146,8 +2146,8 @@
     "uniques": [
       "[+20]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 46,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 운룡호신강기 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -2165,7 +2165,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 47,
     "row": 2,
     "civilopediaText": [
       {
@@ -2184,8 +2184,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 47,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 운해비영 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2203,8 +2203,8 @@
     "uniques": [
       "Double movement in [Hill]"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 47,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 운룡대팔식 초성: 언덕 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -2222,8 +2222,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Rough terrain] tiles> <when attacking>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 47,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 운룡대팔식 대성: 험지 공격 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2241,8 +2241,8 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 47,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 용봉대구식 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -2260,8 +2260,8 @@
     "uniques": [
       "[+40]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 47,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 용봉대구식 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -2286,8 +2286,8 @@
       "Only available <for units with [WH Kunlun I3T2]>",
       "Only available <for units with [WH Kunlun S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 46,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 태허도룡검법: 험지 전투력 +50%, 공격 +25%, 강을 건너 공격할 때의 불이익 제거. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -2301,7 +2301,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 49,
     "row": 1,
     "civilopediaText": [
       {
@@ -2320,8 +2320,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 48,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복호권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2339,8 +2339,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 48,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 복호권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2358,8 +2358,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 48,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 표설천운장 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2377,8 +2377,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 48,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 표설천운장 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2396,8 +2396,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 48,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대라수미혜검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2415,8 +2415,8 @@
     "uniques": [
       "[+20]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 48,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대라수미혜검 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -2434,8 +2434,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 49,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 대정신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2453,8 +2453,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 49,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 대정신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -2472,8 +2472,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 49,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 무상금광신공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2491,8 +2491,8 @@
     "uniques": [
       "[+5]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 49,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 무상금광신공 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2510,8 +2510,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 49,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 관음금정신공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2529,8 +2529,8 @@
     "uniques": [
       "[+25]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 49,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 관음금정신공 대성: 방어 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -2548,7 +2548,7 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 1,
+    "column": 50,
     "row": 2,
     "civilopediaText": [
       {
@@ -2567,8 +2567,8 @@
     "uniques": [
       "[+8]% Strength <vs [Wounded] units>"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 50,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 탄금지 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -2586,8 +2586,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 50,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 구전환영보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2605,8 +2605,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 50,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 구전환영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2624,8 +2624,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 50,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 비상련화 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2643,8 +2643,8 @@
     "uniques": [
       "[+20]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 50,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 비상련화 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -2669,8 +2669,8 @@
       "Only available <for units with [WH Emei I3T2]>",
       "Only available <for units with [WH Emei S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 49,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 불광보조: 전투력 +30%, 휴식 회복 +5, 인접한 다른 아군의 휴식 회복 +15 (자기 제외, 동일 오라 비중첩). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 인접 아군 회복 오라는 MapUnit.kt에서 최댓값만 적용되므로 여러 부대를 붙여도 중첩되지 않으며 자기 자신에게는 중복 적용되지 않습니다."
@@ -2684,7 +2684,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 52,
     "row": 1,
     "civilopediaText": [
       {
@@ -2703,8 +2703,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 51,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 송풍검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2722,8 +2722,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 51,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 송풍검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2741,8 +2741,8 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 51,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 청풍검법 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -2760,8 +2760,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 51,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 청풍검법 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -2779,8 +2779,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 51,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 최심장 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2798,8 +2798,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 51,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 최심장 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -2817,8 +2817,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 52,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 청명심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2836,8 +2836,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 52,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 청명심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -2855,8 +2855,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 52,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 대라무위신공 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2874,8 +2874,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 52,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 대라무위신공 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -2893,8 +2893,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 52,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만상귀일신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -2912,8 +2912,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 52,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만상귀일신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -2931,7 +2931,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 53,
     "row": 2,
     "civilopediaText": [
       {
@@ -2950,8 +2950,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 53,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 비류보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -2969,8 +2969,8 @@
     "uniques": [
       "Double movement in [Forest]"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 53,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 세류표 초성: 숲 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -2988,8 +2988,8 @@
     "uniques": [
       "Double movement in [Jungle]"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 53,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 세류표 대성: 정글 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -3007,8 +3007,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 53,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 환환미종보 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3027,8 +3027,8 @@
       "Ignores Zone of Control",
       "[+10]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 53,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 환환미종보 대성: 적 통제구역 무시, 근접 방어 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -3053,8 +3053,8 @@
       "Only available <for units with [WH Qingcheng I3T2]>",
       "Only available <for units with [WH Qingcheng S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 52,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 청운적하검법: 공격 +40%, 이동력 +1, 공격 후 남은 이동력으로 이동 가능. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -3068,7 +3068,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 55,
     "row": 1,
     "civilopediaText": [
       {
@@ -3087,8 +3087,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 54,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 기봉검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3106,8 +3106,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 54,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 기봉검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3125,8 +3125,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 54,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 분광삼십육검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3144,8 +3144,8 @@
     "uniques": [
       "[+8]% Strength <when attacking>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 54,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 분광삼십육검 대성: 공격 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -3163,8 +3163,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 54,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 회풍무류검법 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3182,8 +3182,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 54,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 회풍무류검법 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -3201,8 +3201,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 55,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 점창심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3220,8 +3220,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 55,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 점창심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -3239,8 +3239,8 @@
     "uniques": [
       "[+5]% XP gained from combat"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 55,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 관일심결 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3258,8 +3258,8 @@
     "uniques": [
       "[+10]% XP gained from combat"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 55,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 관일심결 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -3277,8 +3277,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 55,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 사일진기 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3296,8 +3296,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 55,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 사일진기 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -3315,7 +3315,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 56,
     "row": 2,
     "civilopediaText": [
       {
@@ -3334,8 +3334,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 56,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 추풍보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3353,8 +3353,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 56,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 응안결 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3372,8 +3372,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 56,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 응안결 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3391,8 +3391,8 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 56,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 응비신법 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -3410,8 +3410,8 @@
     "uniques": [
       "[+40]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 56,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 응비신법 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -3435,8 +3435,8 @@
       "Only available <for units with [WH Diancang I3T2]>",
       "Only available <for units with [WH Diancang S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 55,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 사일검법: 부상 적 부대 상대 전투력 +70%, 공격 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -3450,7 +3450,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 58,
     "row": 1,
     "civilopediaText": [
       {
@@ -3469,8 +3469,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 57,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 쇄비권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3488,8 +3488,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 57,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 쇄비권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3507,8 +3507,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 57,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 취팔선권 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3526,8 +3526,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 57,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 취팔선권 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3545,8 +3545,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 57,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용음십이수 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3564,8 +3564,8 @@
     "uniques": [
       "[+20]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 57,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 용음십이수 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -3583,8 +3583,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 58,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 개방토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3602,8 +3602,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 58,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 개방토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -3621,8 +3621,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 58,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 항룡심결 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3640,8 +3640,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 58,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 항룡심결 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3659,8 +3659,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 58,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 유룡호체공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3678,8 +3678,8 @@
     "uniques": [
       "[+20]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 58,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 유룡호체공 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -3697,7 +3697,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 59,
     "row": 2,
     "civilopediaText": [
       {
@@ -3716,8 +3716,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 59,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 유랑보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3735,8 +3735,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 59,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 타구진 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -3754,8 +3754,8 @@
     "uniques": [
       "[+20]% to Flank Attack bonuses"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 59,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 타구진 대성: 기본 협공 보너스 +20% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -3773,8 +3773,8 @@
     "uniques": [
       "[+10]% Strength <vs [Mounted] units>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 59,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 타구봉법 초성: 기병 상대 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -3792,8 +3792,8 @@
     "uniques": [
       "[+40]% Strength <vs [Mounted] units>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 59,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 타구봉법 대성: 기병 상대 전투력 +40%. 앞선 승급과 효과가 누적됩니다."
@@ -3817,8 +3817,8 @@
       "Only available <for units with [WH Beggars I3T2]>",
       "Only available <for units with [WH Beggars S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 58,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 항룡십팔장: 전투력 +40%, 해당 부대 유지비 -30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -3832,7 +3832,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 61,
     "row": 1,
     "civilopediaText": [
       {
@@ -3851,8 +3851,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 60,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 철검십식 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3870,8 +3870,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 60,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 철검십식 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3889,8 +3889,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 60,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대연검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -3908,8 +3908,8 @@
     "uniques": [
       "[+8]% Strength <when attacking>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 60,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 대연검법 대성: 공격 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -3927,8 +3927,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 60,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 창궁무애검법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -3946,8 +3946,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 60,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 창궁무애검법 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -3965,8 +3965,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 61,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 창궁대연신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -3984,8 +3984,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 61,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 창궁대연신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -4003,8 +4003,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 61,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천뢰기 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4022,8 +4022,8 @@
     "uniques": [
       "[+8]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 61,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천뢰기 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -4041,8 +4041,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 61,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천뢰제왕신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4060,8 +4060,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 61,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천뢰제왕신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -4079,7 +4079,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 62,
     "row": 2,
     "civilopediaText": [
       {
@@ -4098,8 +4098,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 62,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천풍신법 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -4117,8 +4117,8 @@
     "uniques": [
       "[-5]% maintenance costs"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 62,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천리호정 초성: 해당 부대 유지비 -5%. 앞선 승급과 효과가 누적됩니다."
@@ -4136,8 +4136,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 62,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천리호정 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -4155,8 +4155,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 62,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 무한보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4174,8 +4174,8 @@
     "uniques": [
       "[+20]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 62,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 무한보 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -4198,8 +4198,8 @@
       "Only available <for units with [WH Nangong I3T2]>",
       "Only available <for units with [WH Nangong S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 61,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 제왕검형: 전투력 +60%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -4213,7 +4213,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 64,
     "row": 1,
     "civilopediaText": [
       {
@@ -4232,8 +4232,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 63,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 우모침 초성: 원거리 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4251,8 +4251,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 63,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 우모침 대성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4270,8 +4270,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 63,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 수전 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4289,8 +4289,8 @@
     "uniques": [
       "[+8]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 63,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 수전 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -4308,8 +4308,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 63,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 폭우이화침 초성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4327,8 +4327,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 63,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 폭우이화침 대성: 원거리 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -4346,8 +4346,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 64,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 독기토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -4365,8 +4365,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 64,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 독기토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -4384,8 +4384,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 64,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 독맥순환 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4403,8 +4403,8 @@
     "uniques": [
       "[+8]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 64,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 독맥순환 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -4422,8 +4422,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 64,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만독호체 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4441,8 +4441,8 @@
     "uniques": [
       "[+20]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 64,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만독호체 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -4460,7 +4460,7 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
+    "column": 65,
     "row": 2,
     "civilopediaText": [
       {
@@ -4479,8 +4479,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 65,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 용독술 대성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4498,8 +4498,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 65,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 금침술 초성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -4517,8 +4517,8 @@
     "uniques": [
       "All adjacent units heal [+2] HP when healing"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 65,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 금침술 대성: 인접한 다른 아군의 휴식 회복 +2 (자기 제외, 동일 오라 비중첩). 앞선 승급과 효과가 누적됩니다."
@@ -4536,8 +4536,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 65,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 허공섭물 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -4556,8 +4556,8 @@
       "[+1] Movement",
       "[+10]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 65,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 허공섭물 대성: 이동력 +1, 원거리 공격 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -4581,8 +4581,8 @@
       "Only available <for units with [WH Tang I3T2]>",
       "Only available <for units with [WH Tang S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 64,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 만천화우: 사거리 +1, 원거리 공격 +40%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 사천당가 문파원은 기본 사거리 2의 원거리 부대이며 만천화우 습득 시 사거리 3이 됩니다."
@@ -4596,7 +4596,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 67,
     "row": 1,
     "civilopediaText": [
       {
@@ -4615,8 +4615,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 66,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 파갑추 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4634,8 +4634,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 66,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 파갑추 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4653,8 +4653,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 66,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤연환탈백도 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4672,8 +4672,8 @@
     "uniques": [
       "[+8]% Strength <vs [Wounded] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 66,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤연환탈백도 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -4691,8 +4691,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 66,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 오호단문도 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4710,8 +4710,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 66,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 오호단문도 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -4729,8 +4729,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 67,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 건곤미허신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -4748,8 +4748,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 67,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 건곤미허신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -4767,8 +4767,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 67,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혼원벽력신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4786,8 +4786,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 67,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혼원벽력신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4805,8 +4805,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 67,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 철혈호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4824,8 +4824,8 @@
     "uniques": [
       "[+20]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 67,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 철혈호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -4843,7 +4843,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 68,
     "row": 2,
     "civilopediaText": [
       {
@@ -4862,8 +4862,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 68,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혼원보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -4881,8 +4881,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 68,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 미허신보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -4900,8 +4900,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 68,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 미허신보 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -4919,8 +4919,8 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 68,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 어기신풍 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -4938,8 +4938,8 @@
     "uniques": [
       "[+40]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 68,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 어기신풍 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -4963,8 +4963,8 @@
       "Only available <for units with [WH Peng I3T2]>",
       "Only available <for units with [WH Peng S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 67,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 혼원벽력도: 도시 상대 전투력 +80%, 공격 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -4978,7 +4978,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 70,
     "row": 1,
     "civilopediaText": [
       {
@@ -4997,8 +4997,8 @@
     "uniques": [
       "[+3]% Strength <vs [Wounded] units>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 69,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 판관필법 초성: 부상 적 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5016,8 +5016,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 69,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 판관필법 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5035,8 +5035,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 69,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 회풍무궁선법 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5054,8 +5054,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 69,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 회풍무궁선법 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5073,8 +5073,8 @@
     "uniques": [
       "[+10]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 69,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 삼법오행검진 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -5092,8 +5092,8 @@
     "uniques": [
       "[+40]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 69,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 삼법오행검진 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -5111,8 +5111,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 70,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현원전단신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5130,8 +5130,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 70,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현원전단신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -5149,8 +5149,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 70,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 보화신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5168,8 +5168,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 70,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 보화신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5187,8 +5187,8 @@
     "uniques": [
       "[+5]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 70,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 구운열염관 초성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5206,8 +5206,8 @@
     "uniques": [
       "[+25]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 70,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 구운열염관 대성: 원거리 방어 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -5225,7 +5225,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 71,
     "row": 2,
     "civilopediaText": [
       {
@@ -5244,8 +5244,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 71,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천기미리보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5263,8 +5263,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 71,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천기신행 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5282,8 +5282,8 @@
     "uniques": [
       "Eliminates combat penalty for attacking over a river"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 71,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천기신행 대성: 강을 건너 공격할 때의 불이익 제거. 앞선 승급과 효과가 누적됩니다."
@@ -5301,8 +5301,8 @@
     "uniques": [
       "[+10]% Strength <when defending> <within [1] tiles of a [City center]>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 71,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 기문둔갑 초성: 도시 1타일 이내 방어 +10% (원안 도시 주둔 방어의 엔진 호환 대안). 앞선 승급과 효과가 누적됩니다."
@@ -5320,8 +5320,8 @@
     "uniques": [
       "[+40]% Strength <when defending> <within [1] tiles of a [City center]>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 71,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 기문둔갑 대성: 도시 1타일 이내 방어 +40% (원안 도시 주둔 방어의 엔진 호환 대안). 앞선 승급과 효과가 누적됩니다."
@@ -5345,8 +5345,8 @@
       "Only available <for units with [WH Zhuge I3T2]>",
       "Only available <for units with [WH Zhuge S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 70,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 팔진도 극의: 전투력 +20%, 1타일 이내 다른 아군 전투 부대의 전투력 +25% (자기 제외, 동일 오라 비중첩). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. MapUnit.kt의 other 필터와 GreatGeneralImplementation.kt의 maxByOrNull로 자기 제외 및 동일 오라 비중첩을 적용합니다."
@@ -5360,7 +5360,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 73,
     "row": 1,
     "civilopediaText": [
       {
@@ -5379,8 +5379,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 72,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤파섬검 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5398,8 +5398,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 72,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤파섬검 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5417,8 +5417,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 72,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤백절검해 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5436,8 +5436,8 @@
     "uniques": [
       "[+8]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 72,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 건곤백절검해 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -5455,8 +5455,8 @@
     "uniques": [
       "[+5]% Strength <vs [Mounted] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 72,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 백가무학 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5474,8 +5474,8 @@
     "uniques": [
       "[+35]% Strength <vs [Mounted] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 72,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 백가무학 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
@@ -5493,8 +5493,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 73,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 건곤무양신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5512,8 +5512,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 73,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 건곤무양신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -5531,8 +5531,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 73,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 이화접목 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5550,8 +5550,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 73,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 이화접목 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5569,8 +5569,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 73,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5588,8 +5588,8 @@
     "uniques": [
       "[+20]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 73,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 호신강기 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -5607,7 +5607,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 74,
     "row": 2,
     "civilopediaText": [
       {
@@ -5626,8 +5626,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 74,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 일엽락 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5645,8 +5645,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 74,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 이형환위 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5664,8 +5664,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 74,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 이형환위 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5683,8 +5683,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 74,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 연자신법 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5702,8 +5702,8 @@
     "uniques": [
       "[+20]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 74,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 연자신법 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -5728,8 +5728,8 @@
       "Only available <for units with [WH Murong I3T2]>",
       "Only available <for units with [WH Murong S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 73,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 두전성이: 방어 +60%, 근접 방어 +30%, 공격 +15%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 실제 피해 반사가 아니라 방어 특화 전투력 보너스입니다."
@@ -5743,7 +5743,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 76,
     "row": 1,
     "civilopediaText": [
       {
@@ -5762,8 +5762,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 75,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마권법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5781,8 +5781,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 75,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마권법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5800,8 +5800,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 75,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마장법 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5819,8 +5819,8 @@
     "uniques": [
       "[+8]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 75,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마장법 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -5838,8 +5838,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 75,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5857,8 +5857,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 75,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 천마검법 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -5876,8 +5876,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 76,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -5895,8 +5895,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 76,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -5914,8 +5914,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 76,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마기결 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5933,8 +5933,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 76,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마기결 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -5952,8 +5952,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 76,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마강기 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -5971,8 +5971,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 76,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 천마강기 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -5990,7 +5990,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 77,
     "row": 2,
     "civilopediaText": [
       {
@@ -6009,8 +6009,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 77,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천마유령보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -6028,8 +6028,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 77,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천마잠영술 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6047,8 +6047,8 @@
     "uniques": [
       "[+5]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 77,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천마잠영술 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6066,8 +6066,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 77,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천마군림보 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -6085,8 +6085,8 @@
     "uniques": [
       "[+45]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 77,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 천마군림보 대성: 기본 협공 보너스 +45% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -6110,8 +6110,8 @@
       "Only available <for units with [WH HeavenlyDemon I3T2]>",
       "Only available <for units with [WH HeavenlyDemon S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 76,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 천마신공: 전투력 +50%, 부상에 따른 전투력 감소 제거. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
@@ -6125,7 +6125,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 79,
     "row": 1,
     "civilopediaText": [
       {
@@ -6144,8 +6144,8 @@
     "uniques": [
       "[+3]% Strength <vs [Wounded] units>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 78,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈영수 초성: 부상 적 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6163,8 +6163,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 78,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈영수 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6182,8 +6182,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 78,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈음장 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6201,8 +6201,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 78,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈음장 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6220,8 +6220,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 78,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈살조 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6239,8 +6239,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 78,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 혈살조 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -6258,8 +6258,8 @@
     "uniques": [
       "Heals [2] damage if it kills a unit"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 79,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈기공 초성: 적 부대 처치 시 체력 2 회복. 앞선 승급과 효과가 누적됩니다."
@@ -6277,8 +6277,8 @@
     "uniques": [
       "Heals [3] damage if it kills a unit"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 79,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈기공 대성: 적 부대 처치 시 체력 3 회복. 앞선 승급과 효과가 누적됩니다."
@@ -6296,8 +6296,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 79,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈해심법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6315,8 +6315,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 79,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈해심법 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6334,8 +6334,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 79,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈마호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6353,8 +6353,8 @@
     "uniques": [
       "[+20]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 79,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 혈마호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -6372,7 +6372,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 80,
     "row": 2,
     "civilopediaText": [
       {
@@ -6391,8 +6391,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 80,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혈영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -6410,8 +6410,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 80,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혈둔술 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6429,8 +6429,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units> <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 80,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혈둔술 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6448,8 +6448,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 80,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혈혼추적술 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6467,8 +6467,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 80,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 혈혼추적술 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -6492,8 +6492,8 @@
       "Only available <for units with [WH BloodCult I3T2]>",
       "Only available <for units with [WH BloodCult S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 79,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 혈신대법: 적 부대 처치 시 체력 30 회복, 공격 +40%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 혈기공(초성 2 + 대성 3)과 합산 시 적 전투 부대 처치마다 총 체력 35를 회복합니다."
@@ -6507,7 +6507,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 82,
     "row": 1,
     "civilopediaText": [
       {
@@ -6526,8 +6526,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 81,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 감산도법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6545,8 +6545,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 81,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 감산도법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6564,8 +6564,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Rough terrain] tiles>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 81,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 개산부법 초성: 험지 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6583,8 +6583,8 @@
     "uniques": [
       "[+8]% Strength <when fighting in [Rough terrain] tiles>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 81,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 개산부법 대성: 험지 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -6602,8 +6602,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 81,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 녹림패도 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6621,8 +6621,8 @@
     "uniques": [
       "[+25]% Strength <when attacking>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 81,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 녹림패도 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
@@ -6640,8 +6640,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 82,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 녹림토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -6659,8 +6659,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 82,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 녹림토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -6678,8 +6678,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 82,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 철포삼 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6697,8 +6697,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 82,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 철포삼 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6716,8 +6716,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 82,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 거령강체공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6735,8 +6735,8 @@
     "uniques": [
       "[+20]% Strength"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 82,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 거령강체공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -6754,7 +6754,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 83,
     "row": 2,
     "civilopediaText": [
       {
@@ -6773,8 +6773,8 @@
     "uniques": [
       "Double movement in [Forest]"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 83,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 산림보 대성: 숲 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -6792,8 +6792,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Rough terrain] tiles> <when defending>"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 83,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 매복결 초성: 험지 방어 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6811,8 +6811,8 @@
     "uniques": [
       "[+8]% Strength <when fighting in [Rough terrain] tiles> <when defending>"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 83,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 매복결 대성: 험지 방어 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
@@ -6830,8 +6830,8 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 83,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 추적술 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
@@ -6850,8 +6850,8 @@
       "[+1] Movement",
       "[+10]% Strength <when fighting in [Rough terrain] tiles>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 83,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 추적술 대성: 이동력 +1, 험지 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -6876,8 +6876,8 @@
       "Only available <for units with [WH Greenwood I3T2]>",
       "Only available <for units with [WH Greenwood S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 82,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 녹림패왕공: 공격 +25%, 약탈 수입 +75% 곱연산 적용 (녹림 국가 특성 +100%와 결합 시 기본의 3.5배, 총 +250%), 약탈 시 체력 회복량 +100%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 약탈 이동력 면제는 녹림 국가 특성(녹림십팔채)으로 분리되어 있습니다. UnitActionsPillage.kt의 곱연산 산식에 맞춰 2.0 x 1.75 = 3.5배가 되도록 [+75]%를 사용합니다."
@@ -6891,7 +6891,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 85,
     "row": 1,
     "civilopediaText": [
       {
@@ -6910,8 +6910,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 84,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 한빙장 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6929,8 +6929,8 @@
     "uniques": [
       "[+5]% Strength <when defending>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 84,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 한빙장 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6948,8 +6948,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 84,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 빙백검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -6967,8 +6967,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 84,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 빙백검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -6986,8 +6986,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 84,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 현빙지 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7005,8 +7005,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 84,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 현빙지 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -7024,8 +7024,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 85,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 빙심결 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -7043,8 +7043,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 85,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 빙심결 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -7062,8 +7062,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Snow] tiles>"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 85,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현음진기 초성: 설원 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7081,8 +7081,8 @@
     "uniques": [
       "[+10]% Strength <when fighting in [Snow] tiles>"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 85,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현음진기 대성: 설원 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -7100,8 +7100,8 @@
     "uniques": [
       "[+3]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 85,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현빙호체공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -7119,8 +7119,8 @@
     "uniques": [
       "[+20]% Strength <vs [Ranged] units> <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 85,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 현빙호체공 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -7138,7 +7138,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 86,
     "row": 2,
     "civilopediaText": [
       {
@@ -7157,8 +7157,8 @@
     "uniques": [
       "Double movement in [Snow]"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 86,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 답설무흔 대성: 설원 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -7176,8 +7176,8 @@
     "uniques": [
       "Double movement in [Tundra]"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 86,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 빙영보 초성: 툰드라 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -7195,8 +7195,8 @@
     "uniques": [
       "[+1] Movement"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 86,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 빙영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
@@ -7214,8 +7214,8 @@
     "uniques": [
       "[+5]% Strength <when fighting in [Tundra] tiles>"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 86,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 설영잠행 초성: 툰드라 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7233,8 +7233,8 @@
     "uniques": [
       "[+30]% Strength <when fighting in [Tundra] tiles>"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 86,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 설영잠행 대성: 툰드라 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -7259,8 +7259,8 @@
       "Only available <for units with [WH IcePalace I3T2]>",
       "Only available <for units with [WH IcePalace S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 85,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 빙백신장: 전투력 +35%, 설원 전투력 +60%, 툰드라 전투력 +60%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 설원과 툰드라는 상호 배타적인 기본 지형이므로 OR 조건으로 동작하며 두 번 계산되지 않습니다."
@@ -7274,7 +7274,7 @@
     "uniques": [
       "This Promotion is free"
     ],
-    "column": 0,
+    "column": 88,
     "row": 1,
     "civilopediaText": [
       {
@@ -7293,8 +7293,8 @@
     "uniques": [
       "[+3]% Strength <when attacking>"
     ],
-    "column": 1,
-    "row": 0,
+    "column": 87,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[주력 무학] 맹호권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -7312,8 +7312,8 @@
     "uniques": [
       "[+5]% Strength <when attacking>"
     ],
-    "column": 2,
-    "row": 0,
+    "column": 87,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[주력 무학] 맹호권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7331,8 +7331,8 @@
     "uniques": [
       "[+3]% Strength <vs [Melee] units>"
     ],
-    "column": 3,
-    "row": 0,
+    "column": 87,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[주력 무학] 웅왕장 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -7350,8 +7350,8 @@
     "uniques": [
       "[+5]% Strength <vs [Melee] units>"
     ],
-    "column": 4,
-    "row": 0,
+    "column": 87,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[주력 무학] 웅왕장 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7369,8 +7369,8 @@
     "uniques": [
       "[+5]% Strength <vs [Wounded] units>"
     ],
-    "column": 5,
-    "row": 0,
+    "column": 87,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[주력 무학] 표영조 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7388,8 +7388,8 @@
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ],
-    "column": 6,
-    "row": 0,
+    "column": 87,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[주력 무학] 표영조 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
@@ -7407,8 +7407,8 @@
     "uniques": [
       "[+1] HP when healing"
     ],
-    "column": 1,
-    "row": 1,
+    "column": 88,
+    "row": 2,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 수왕심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
@@ -7426,8 +7426,8 @@
     "uniques": [
       "[+2] HP when healing"
     ],
-    "column": 2,
-    "row": 1,
+    "column": 88,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 수왕심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
@@ -7445,8 +7445,8 @@
     "uniques": [
       "[+3]% Strength"
     ],
-    "column": 3,
-    "row": 1,
+    "column": 88,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 야수호흡 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -7464,8 +7464,8 @@
     "uniques": [
       "[+5]% Strength"
     ],
-    "column": 4,
-    "row": 1,
+    "column": 88,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 야수호흡 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7483,8 +7483,8 @@
     "uniques": [
       "[+3]% Strength <when defending>"
     ],
-    "column": 5,
-    "row": 1,
+    "column": 88,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만수호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
@@ -7502,8 +7502,8 @@
     "uniques": [
       "[+20]% Strength <when defending>"
     ],
-    "column": 6,
-    "row": 1,
+    "column": 88,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[내공과 호신] 만수호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
@@ -7521,7 +7521,7 @@
     "uniques": [
       "[+1] Sight"
     ],
-    "column": 1,
+    "column": 89,
     "row": 2,
     "civilopediaText": [
       {
@@ -7540,8 +7540,8 @@
     "uniques": [
       "Double movement in [Jungle]"
     ],
-    "column": 2,
-    "row": 2,
+    "column": 89,
+    "row": 3,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 밀림보 대성: 정글 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
@@ -7559,8 +7559,8 @@
     "uniques": [
       "[+5]% XP gained from combat"
     ],
-    "column": 3,
-    "row": 2,
+    "column": 89,
+    "row": 4,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 야수교감 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
@@ -7578,8 +7578,8 @@
     "uniques": [
       "[+10]% XP gained from combat"
     ],
-    "column": 4,
-    "row": 2,
+    "column": 89,
+    "row": 5,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 야수교감 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
@@ -7597,8 +7597,8 @@
     "uniques": [
       "[+15]% to Flank Attack bonuses"
     ],
-    "column": 5,
-    "row": 2,
+    "column": 89,
+    "row": 6,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 군수합격술 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -7616,8 +7616,8 @@
     "uniques": [
       "[+45]% to Flank Attack bonuses"
     ],
-    "column": 6,
-    "row": 2,
+    "column": 89,
+    "row": 7,
     "civilopediaText": [
       {
         "text": "[기동과 보조] 군수합격술 대성: 기본 협공 보너스 +45% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
@@ -7641,8 +7641,8 @@
       "Only available <for units with [WH BeastPalace I3T2]>",
       "Only available <for units with [WH BeastPalace S3T2]>"
     ],
-    "column": 7,
-    "row": 1,
+    "column": 88,
+    "row": 8,
     "civilopediaText": [
       {
         "text": "[최종 무학] 만수귀원공: 험지 전투력 +50%, 이동력 +2. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."

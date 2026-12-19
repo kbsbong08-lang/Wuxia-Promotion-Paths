@@ -11,6 +11,8 @@
    - Unciv `5.0.7`의 `UniqueType.kt`를 직접 확인해 최종 무학에 정식 조건절인 `Only available <for units with [...]>` 3중 AND 조건을 적용했습니다. 참고코드 v2 예시의 `with the [...] promotion` 문구와 달리 실제 엔진 정의와 일치하는 문법입니다.
    - 무료 입문 표식에 `This Promotion is free`를 부여해 유료 승급 19회(누적 1,900 XP) 계산에서 제외되도록 구성했습니다.
    - 소림사와 모용세가의 `호신강기` 등 동일 표시 이름 무공의 내부 ID를 문파별로 완전히 분리했습니다.
+   - Unciv `5.0.7` `RulesetValidator.checkPromotion` 규칙에 맞춰 400개 승급의 `row`/`column` 좌표를 문파별 고유 영역(`row` 1~8, `column` 30~89)에 재배치해 모드 내부와 기본 규칙(`Civ V - Gods & Kings`, `column` 0~26) 간 위치 중복 오류를 해소했습니다.
+   - 20개 세력의 `innerColor`/`outerColor` 명암비를 WCAG 3.0 이상으로 보정해 Unciv 내장 색상 대비 경고를 해소했습니다.
 
 2. **20개 세력 국가 특성 구현과 호환성 구분**
    - 구파일방 10개, 오대세가 5개, 기타 5개 전체 20개 세력의 `Nations.json`에 국가 특성을 반영했습니다.
